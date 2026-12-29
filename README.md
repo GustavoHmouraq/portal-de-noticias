@@ -14,9 +14,9 @@ Seu desenvolvimento teve como foco a aplicação de conceitos de desenvolvimento
 
 ## 📸 Preview
 
-![Página inicial](./assets/preview-01.webp)
+![Página inicial](./assets/readme/readme1.png)
 
-![Seção de notícias](./assets/preview-02.webp)
+![Seção de notícias](./assets/readme/readme2.png)
 
 ## ✨ Características do projeto
 
