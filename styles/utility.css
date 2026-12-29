@@ -27,3 +27,7 @@
 .text-sm {
   font: var(--text);
 }
+
+.gap-32 {
+  gap: 32px;
+}
